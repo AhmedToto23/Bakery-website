@@ -1,0 +1,205 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f9f9f9;
+}
+
+.head {
+    background-color: saddlebrown;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    margin: 0;
+}
+
+header {
+    background-color: rgba(255, 255, 255, 0.8);
+    position: static;
+    width: 100%;
+    padding: 10px 0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+.hero {
+    background-image: url('https://pfst.cf2.poecdn.net/base/image/c475439378b9b074be15dd91356225c06e49705b023f2373b75523b609f782bd?w=1024&h=768&pmaid=254736297');
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 60px;
+}
+
+.hero h1 {
+    font-size: 3em;
+    margin: 0;
+}
+
+.hero p {
+    font-size: 1.5em;
+}
+
+.buttons {
+    margin: 20px 0;
+}
+
+.buttons button {
+    padding: 10px 20px;
+    margin: 0 5px;
+    border: none;
+    background-color: #ff5733;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 1em;
+    transition: background-color 0.3s;
+}
+
+.buttons button:hover {
+    background-color: #c0392b;
+}
+
+.buttons a {
+    text-decoration: none;
+    color: #f9f9f9;
+}
+
+h2 {
+    text-align: center;
+    color: gray;
+}
+
+.products-container {
+    overflow-x: auto;
+    white-space: nowrap;
+    padding: 2rem;
+    margin-top: 20px;
+}
+
+.products-container::-webkit-scrollbar {
+    height: 12px;
+}
+
+.products-container::-webkit-scrollbar-thumb {
+    background-color: #333;
+    border-radius: 6px;
+}
+
+.products-container::-webkit-scrollbar-track {
+    background-color: #ddd;
+}
+
+.products {
+    display: inline-flex;
+    gap: 2rem;
+}
+
+.product {
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: center;
+    width: 300px;
+    height: 400px;
+    flex-shrink: 0;
+    background-color: #fff;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.product:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+    filter: brightness(1.1);
+}
+
+.product img {
+    width: 200px;
+    height: 250px;
+    border-bottom: 1px solid #ddd;
+}
+
+.product h3 {
+    margin: 1rem 0 0.5rem;
+    font-size: 1.25rem;
+    color: #333;
+}
+
+.product p {
+    margin: 0.5rem 0 1rem;
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #28a745;
+}
+
+.product button {
+    padding: 0.5rem 1rem;
+    color: #fff;
+    background-color: #333;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.product button a {
+    text-decoration: none;
+    color: #f9f9f9;
+}
+
+.product button:hover {
+    background-color: #555;
+    transform: scale(1.1);
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #333;
+    color: white;
+    position: relative;
+    bottom: 0;
+}
+
+@media (max-width: 600px) {
+    .hero h1 {
+        font-size: 2em;
+    }
+
+    .hero p {
+        font-size: 1.2em;
+    }
+
+    .products-container {
+        padding: 1rem;
+    }
+
+    .product {
+        width: 80%;
+        height: auto;
+    }
+
+    .products {
+        flex-direction: column;
+        align-items: center;
+    }
+}
